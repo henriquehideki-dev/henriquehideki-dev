@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Henrique
 
-<!--
-**henriquehideki-dev/henriquehideki-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I come from IT support and infrastructure, and I'm now studying software engineering and DevOps. I'm learning C# first, then Go.
 
-Here are some ideas to get you started:
+This account is new and I'm starting it from scratch. My first projects will appear here as I finish them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Where I am now
+
+- Studying software engineering, after finishing a degree in Systems Analysis and Development.
+- Learning C# as my main language.
+- Studying DevOps basics: Docker, CI/CD with GitHub Actions, Terraform and AWS.
+
+## Background
+
+- 2 years in IT support and infrastructure: Linux, Windows, Active Directory, networking, virtualization and shell scripting.
+- AWS Certified Cloud Practitioner.
+
+## Contact
+
+[LinkedIn](linkedin.com/in/henriquehideki)
